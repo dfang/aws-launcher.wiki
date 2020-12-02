@@ -1,4 +1,4 @@
-## AWS 服务的命名规则
+# AWS 服务的命名规则
 
 通常如果一个服务的名字是 name, 那么这个服务的地址有如下规律
 
@@ -8,8 +8,9 @@
 
 但是也有少数例外
 
-homeName 跟 consoleName 不一样
+## homeName 跟 consoleName 一样
 
+## homeName 跟 consoleName 不一样
 1. homeName 比 consoleName多一横 这一类icons命名为xx-xx
 
 比如
@@ -19,7 +20,7 @@ consoleURL -> console.aws.amazon.com/appmesh
 homeURL -> aws.amazon.com/managed-services
 consoleURL -> console.aws.amazon.com/managedservices
 
-2. 完全不一样
+## homeName 跟 consoleName 完全不一样
 
 StepFunctions
 homeURL -> aws.amazon.com/step-functions
@@ -28,6 +29,14 @@ consoleURL ->  console.aws.amazon.com/states
 homeURL -> aws.amazon.com/server-migration-service
 consoleURL -> console.aws.amazon.com/servermigration
 
-
 homeURL -> aws.amazon.com/certificate-manager
 consoleURL -> console.aws.amazon.com/acm
+
+## 只有服务介绍页面，没有特定console页面
+
+https://aws.amazon.com/elasticloadbalancing/
+https://aws.amazon.com/autoscaling/
+https://aws.amazon.com/global-accelerator/
+https://aws.amazon.com/ebs/
+
+
